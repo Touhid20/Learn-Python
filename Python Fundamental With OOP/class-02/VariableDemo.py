@@ -43,3 +43,69 @@ x = y = z = "Orange"
 print(x)
 print(y)
 print(z)
+
+# Unpack a Collection
+print("Unpack a Collectio")
+fruits = ["apple", "banana", "chery"]
+x, y, z = fruits
+print(x)
+print(y)
+print(z)
+
+# Output Variables
+print("Output Variables")
+print("--------------------")
+x = "Python is awesome"
+print(x)
+
+# In the print() function, you output multiple variables, separated by a comma:
+x = "Python"
+y = "is"
+z = "awesome"
+print(x, y, z)
+
+# You can also use the + operator to output multiple variables:
+x = "Python "
+y = "is "
+z = "awesome2"
+print(x + y + z)
+
+# For numbers, the + character works as a mathematical operator:
+x = 5
+y = 10
+print(x + y)
+# In the print() function, when you try to combine a string and a number with the + operator, Python will give you an error:
+x = 5
+y = "John"
+print(x, y)
+
+# Python - Global Variables
+print("-------------------")
+x = "Awesome"
+def my_func():
+    print("python is", x)
+my_func() 
+
+print("-------------------")
+x = "Awesome"
+def my_func2():
+    x = "fantastic"
+    print("python is", x)
+my_func2()
+
+print("-------------------")
+# The global Keyword
+print("The global Keyword")
+def my_func():
+    global x 
+    x = "fantastic"
+my_func()
+print("python is", x)
+
+# Change global variable value inside the function using global keyword
+global_var = "fantastic"
+def my_func():
+    global  global_var
+    global_var = "Awesome"
+my_func()
+print("python is ", global_var)

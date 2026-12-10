@@ -1,0 +1,20 @@
+Data Types in Python
+---------------------
+Data has Varias types in Python
+1. Numaric Type
+    i.      int
+    ii.     float
+    iii.    complex
+2. Sequnce Type
+    i.      String
+    ii.     List
+    iii.    Tuple
+3. Mapping
+    i.      Dictionary
+4. Set
+    i.      Set
+    ii.     frozenset
+5. Boolean
+    i.      Boolea
+6. None 
+    i. NoneType

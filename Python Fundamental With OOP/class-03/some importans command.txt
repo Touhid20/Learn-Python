@@ -1,0 +1,5 @@
+1. for check current location:          pwd
+2. change directory:                    cd folder_name
+3. back to directory:                   cd..
+4. check list all files and folders:    ls
+5. Create directory :                   mkdir folder_name     
