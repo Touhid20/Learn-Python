@@ -1,0 +1,27 @@
+1. Variable: Variables are containers for storing data values.
+x= 5
+x= 'Touhid'
+
+print(x)
+# print(y)
+
+2. Casting : If you want to specify the data type of a variable, this can be done with casting.
+x = str(3)    # x will be '3'
+y = int(3)    # y will be 3
+z = float(3)  # z will be 3.0
+print(x) 
+print(y) 
+print(z) 
+
+3. Get the Type: We can get the data type of the variable with the type() function.
+	x = 5
+        y = "John"
+	print(type(x))
+	print(type(y))
+4. Single or Double Quotes: String variables can be declared either by using single or double quotes
+	x = "John"
+	# is the same as
+	y = 'Touhid'
+	print(x)
+	print(y)
+5. Case-Sensitive: Variable name are case sensitive.

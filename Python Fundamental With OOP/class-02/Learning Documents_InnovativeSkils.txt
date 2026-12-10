@@ -1,0 +1,55 @@
+1. Variable: Variables are containers for storing data values.
+There are two type of variables 
+i) Single value variable.
+ii) Multiple value variable.
+
+2. Some Rules to declare variable:
+	i) Must begin with a letter (a-z, A-Z) or an underscore
+	ii) Subsequence character can be letters, or digits(0-9)
+	iii) Can't be a python keyword. Keywords are reserved words that python uses for its syntax and structure, like, if, else, for, while, etc.
+Example of variable: 
+	i) my_variable
+	ii) someVar
+	iii) _underscore_var
+	iv) Variable2
+Example of invalid variable:
+	i) 2variable 		# Cannot start with digits
+	ii) my-variable 	# Hyphens are not allowed
+	iii) for 		# Reserved keywords Cannot be used
+
+3. Some Convention of Variable 
+	i) Descriptive Name: Variable names should clearly convey their purpose or meaning. 
+	 # Good
+	user_age = 30
+	# Bad 
+	x = 30
+
+	ii) Use lowercase with underscore for multiple names(snake_case):
+This styles widely adopted in the python community and improves readabilities.
+	# Good
+	user_age = 30
+	# Bad
+	userAge = 30
+https://docs.python-guide.org/writing/style/   (for learn more)
+
+
+	iii) Be Consistent: Stick to a naming convention throughout your codebase to maintain consistency. 
+
+	# Good
+	first_name = 30
+	last_name = 30
+	# Bad
+	firstName = 30
+	lastName = 30
+
+	iv) Use meaningful abbreviation(sparingly): Sometimes using abbreviations can make variable names more concise, but be careful not to sacrifice clarity
+
+	# Good
+	num_students = 100
+	num_stud = 100 (okay depending on context)
+	# Bad
+	ns = 100
+	
+
+
+
