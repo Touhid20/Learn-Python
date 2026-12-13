@@ -1,0 +1,6 @@
+1. List er method count() exact match kore ki?
+    Ans: yes count() method exact match kore.
+
+2. append() r extend() er moddhe parthokko kothai?
+    ans: append() একটি element-কে List-এর last index a  add করে।
+    r extend holo ekta list last er index a add kore.
