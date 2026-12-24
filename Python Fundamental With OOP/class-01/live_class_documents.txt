@@ -1,0 +1,5 @@
+Question
+------------------
+1. frontend librarys and frameworks..
+2. what is variable ? why use varible?
+3. Java er shathe anguler ta valo keno dependency injection er jonno?

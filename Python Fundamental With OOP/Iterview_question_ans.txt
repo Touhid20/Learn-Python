@@ -4,3 +4,8 @@
 2. append() r extend() er moddhe parthokko kothai?
     ans: append() একটি element-কে List-এর last index a  add করে।
     r extend holo ekta list last er index a add kore.
+
+3. What is inheritance? explain with real life example? give some used case.
+
+4. how many types of inheritance?
+ 
