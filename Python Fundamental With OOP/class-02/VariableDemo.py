@@ -109,3 +109,10 @@ def my_func():
     global_var = "Awesome"
 my_func()
 print("python is ", global_var)
+
+print("-------------------")
+print()
+
+x = input("enter something: ")
+print(type(x))
+print(int(x))
